@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -30,3 +31,7 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+=======
+# Johan-och-Lisa-webbsida
+Website and admin dashboard for Johan &amp; Lisa Jansson Bygg AB. Manage properties, rental applications, stable spaces, maintenance reports and website content.
+>>>>>>> c8f7adb31f97851a1be490dd4811399be349e1e7
