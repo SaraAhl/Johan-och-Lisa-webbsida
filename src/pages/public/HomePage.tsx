@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 
 function HomePage() {
   return (
@@ -5,8 +6,9 @@ function HomePage() {
 
       {/* HERO */}
       <section
-        className="relative flex min-h-[680px] items-center bg-cover bg-center px-6 py-24 md:min-h-[700px] md:px-16"
+        className="relative flex min-h-[680px] items-center px-6 py-24 md:min-h-[700px] md:px-16"
         style={{
+          backgroundColor: '#304A32',
           backgroundImage: `
             linear-gradient(
               90deg,
@@ -16,27 +18,17 @@ function HomePage() {
             ),
             url('/images/general/gården.jpg')
           `,
-          backgroundPosition: 'center 45%',
+          backgroundPosition: 'center center',
+          backgroundSize: '100% auto',
+          backgroundRepeat: 'no-repeat',
         }}
       >
         <div className="mx-auto w-full max-w-7xl">
           <div className="max-w-2xl text-white">
 
-            <div className="mb-8 flex items-center gap-5">
-              <span className="h-px w-14 bg-[#F8F5EC]" />
-              <p className="text-sm uppercase tracking-[0.25em]">
-                Stillestorps gård
-              </p>
-              <span className="h-px w-14 bg-[#F8F5EC]" />
-            </div>
-
-            <h1 className="mb-5 font-serif text-5xl font-semibold leading-[1.08] md:text-7xl">
+            <h1 className="mb-7 font-serif text-5xl font-semibold leading-[1.08] md:text-7xl">
               Välkommen!
             </h1>
-
-            <p className="mb-6 font-serif text-2xl italic md:text-3xl">
-              Bo och trivs på landet.
-            </p>
 
             <p className="mb-10 max-w-lg font-serif text-lg leading-relaxed md:text-xl">
               En verksamhet med fastigheter,
@@ -45,19 +37,19 @@ function HomePage() {
 
             <div className="flex flex-wrap gap-5">
 
-              <a
-                href="/fastigheter"
+              <Link
+                to="/fastigheter"
                 className="rounded-xl border border-[#F8F5EC] px-7 py-4 font-serif text-lg text-white transition duration-300 hover:bg-[#F8F5EC] hover:text-[#26384A]"
               >
                 ♧ &nbsp; Utforska våra fastigheter
-              </a>
+              </Link>
 
-              <a
-                href="/om-garden"
-                className="rounded-xl bg-[#F8F5EC] px-7 py-4 font-serif text-lg text-[#304A32] transition duration-300 hover:bg-white"
+              <Link
+                to="/stallplatser"
+                className="relative z-10 inline-flex cursor-pointer items-center justify-center rounded-xl bg-[#F8F5EC] px-7 py-4 font-serif text-lg text-[#304A32] transition duration-300 hover:bg-white"
               >
-                Läs om gården
-              </a>
+                Läs om stallverksamheten
+              </Link>
 
             </div>
           </div>
@@ -99,50 +91,62 @@ function HomePage() {
       {/* VÅRA OMRÅDEN */}
       <section className="mx-auto grid max-w-6xl gap-6 px-6 pb-24 md:grid-cols-3 md:px-16">
 
-        <a
-          href="/fastigheter"
+        {/* Fastigheter */}
+        <Link
+          to="/fastigheter"
           className="group rounded-2xl bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"
         >
           <h3 className="mb-3 font-serif text-2xl font-semibold text-[#304A32]">
             Fastigheter
           </h3>
+
           <p className="mb-6 leading-relaxed text-[#687064]">
             Upptäck våra bostäder och lediga hyresmöjligheter.
           </p>
+
           <span className="font-medium text-[#304A32]">
             Läs mer →
           </span>
-        </a>
+        </Link>
 
-        <a
-          href="/stallplatser"
+        {/* Stallplatser */}
+        <Link
+          to="/stallplatser"
           className="group rounded-2xl bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"
         >
           <h3 className="mb-3 font-serif text-2xl font-semibold text-[#304A32]">
             Stallplatser
           </h3>
+
           <p className="mb-6 leading-relaxed text-[#687064]">
             Läs mer om våra stall och möjligheter till stallplats.
           </p>
+
           <span className="font-medium text-[#304A32]">
             Läs mer →
           </span>
-        </a>
+        </Link>
 
-        <a
-          href="/om-garden"
+        {/* Felanmälan */}
+        <Link
+          to="/felanmalan"
           className="group rounded-2xl bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"
         >
           <h3 className="mb-3 font-serif text-2xl font-semibold text-[#304A32]">
-            Stillestorps gård
+            Felanmälan
           </h3>
+
           <p className="mb-6 leading-relaxed text-[#687064]">
-            Lär känna gården och vår verksamhet.
+            Har något gått sönder eller uppstått ett problem i
+            bostaden du hyr av oss? Gör en felanmälan så
+            återkommer vi till dig för att komma överens om en
+            tid då vi kan komma och titta på problemet.
           </p>
+
           <span className="font-medium text-[#304A32]">
-            Läs mer →
+            Gör en felanmälan →
           </span>
-        </a>
+        </Link>
 
       </section>
 

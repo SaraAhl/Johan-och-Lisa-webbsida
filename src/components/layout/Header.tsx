@@ -40,10 +40,10 @@ function Header() {
           </Link>
 
           <Link
-            to="/om-garden"
+            to="/felanmalan"
             className="font-medium text-[#304A32] transition hover:text-[#71816A]"
           >
-            Om gården
+            Felanmälan
           </Link>
 
           <Link
